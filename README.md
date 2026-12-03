@@ -18,7 +18,7 @@ An unfinished experimental e-commerce project exploring dynamic products, user a
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 [![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)](https://supabase.com/)
 
-[🇺🇸 English](#english) · [🇮🇷 فارسی](#فارسی)
+[🇺🇸 English](#-english) · [🇮🇷 فارسی](#-فارسی)
 
 </div>
 
